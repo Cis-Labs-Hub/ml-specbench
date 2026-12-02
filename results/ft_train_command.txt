@@ -1,0 +1,9 @@
+# Timestamp: 2026-11-30T20:49:55.185188+00:00
+# Git SHA: 9a74c673c42b8c255336bf0df4353c71b5b9bb6a
+# World size: 1
+# speculators: 0.10.0a102
+# vllm: not installed
+# transformers: 5.19.0
+# torch: 2.14.1
+# compressed-tensors: not installed
+/content/ft/train_ft.py --speculator-type dflash2 --verifier-name-or-path Qwen/Qwen3.8-27B-FP8 --from-pretrained /content/ftwork/zlab_spec --data-path /content/ftwork/prep --vllm-endpoint http://localhost:8400/v1 --hidden-states-backend file --hidden-states-path /dev/shm/cis_hs --on-missing generate --request-timeout 300 --max-retries 3 --total-seq-len 4096 --max-anchors 512 --train-data-ratio 0.98 --loss-fn ce --per-position-loss-weight dpace --selector-miss-policy strict --optimizer muon --lr 5e-5 --muon-lr 2.5e-4 --weight-decay 0.0 --muon-weight-decay 0.0 --scheduler-type cosine --scheduler-warmup-ratio 0.04 --epochs 2 --checkpoint-freq 0.125 --gradient-checkpointing --num-workers 2 --seed 42 --log-freq 20 --save-path /content/ftwork/ckpt

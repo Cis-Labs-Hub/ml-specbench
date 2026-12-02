@@ -1,0 +1,351 @@
+{
+ "target": "Qwen/Qwen3.8-27B-FP8",
+ "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+ "prompts_file": "/content/ftwork/data/ft_prompts.jsonl",
+ "n_prompts": 39987,
+ "n_rows": 39983,
+ "skipped_too_long": [
+  "wildchat-sk-af3aa726b213",
+  "wildchat-ur-1032df590bdf",
+  "wildchat-ur-4e7e75cff330",
+  "wildchat-ur-6bc6b670c132"
+ ],
+ "sampling": {
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "top_k": 20,
+  "max_tokens": 768,
+  "thinking_frac": 0.15
+ },
+ "totals": {
+  "rows": 39983,
+  "prompt_tok": 6617155,
+  "out_tok": 20804482,
+  "thinking": 5905,
+  "finish_length": 18685
+ },
+ "by_lang": {
+  "ar": {
+   "rows": 1216,
+   "prompt_tok": 168843,
+   "out_tok": 550772,
+   "thinking": 166,
+   "finish_length": 421
+  },
+  "bg": {
+   "rows": 200,
+   "prompt_tok": 14596,
+   "out_tok": 116284,
+   "thinking": 29,
+   "finish_length": 124
+  },
+  "bn": {
+   "rows": 1499,
+   "prompt_tok": 220388,
+   "out_tok": 687244,
+   "thinking": 225,
+   "finish_length": 500
+  },
+  "ca": {
+   "rows": 200,
+   "prompt_tok": 14409,
+   "out_tok": 95728,
+   "thinking": 27,
+   "finish_length": 71
+  },
+  "cs": {
+   "rows": 200,
+   "prompt_tok": 37726,
+   "out_tok": 105710,
+   "thinking": 25,
+   "finish_length": 102
+  },
+  "da": {
+   "rows": 971,
+   "prompt_tok": 60625,
+   "out_tok": 500190,
+   "thinking": 149,
+   "finish_length": 394
+  },
+  "de": {
+   "rows": 1216,
+   "prompt_tok": 152217,
+   "out_tok": 712957,
+   "thinking": 161,
+   "finish_length": 689
+  },
+  "el": {
+   "rows": 200,
+   "prompt_tok": 36295,
+   "out_tok": 119060,
+   "thinking": 33,
+   "finish_length": 120
+  },
+  "en": {
+   "rows": 12000,
+   "prompt_tok": 2568018,
+   "out_tok": 6642633,
+   "thinking": 1795,
+   "finish_length": 6245
+  },
+  "es": {
+   "rows": 1216,
+   "prompt_tok": 194334,
+   "out_tok": 671928,
+   "thinking": 164,
+   "finish_length": 622
+  },
+  "fa": {
+   "rows": 200,
+   "prompt_tok": 21897,
+   "out_tok": 112798,
+   "thinking": 29,
+   "finish_length": 117
+  },
+  "fi": {
+   "rows": 200,
+   "prompt_tok": 10769,
+   "out_tok": 90409,
+   "thinking": 27,
+   "finish_length": 64
+  },
+  "fr": {
+   "rows": 1216,
+   "prompt_tok": 171409,
+   "out_tok": 654053,
+   "thinking": 208,
+   "finish_length": 583
+  },
+  "he": {
+   "rows": 200,
+   "prompt_tok": 61307,
+   "out_tok": 89038,
+   "thinking": 24,
+   "finish_length": 76
+  },
+  "hi": {
+   "rows": 1061,
+   "prompt_tok": 106003,
+   "out_tok": 550587,
+   "thinking": 152,
+   "finish_length": 482
+  },
+  "hu": {
+   "rows": 200,
+   "prompt_tok": 17524,
+   "out_tok": 128879,
+   "thinking": 27,
+   "finish_length": 138
+  },
+  "id": {
+   "rows": 1216,
+   "prompt_tok": 119323,
+   "out_tok": 560253,
+   "thinking": 162,
+   "finish_length": 367
+  },
+  "it": {
+   "rows": 200,
+   "prompt_tok": 25194,
+   "out_tok": 112942,
+   "thinking": 36,
+   "finish_length": 104
+  },
+  "ja": {
+   "rows": 1216,
+   "prompt_tok": 156369,
+   "out_tok": 484084,
+   "thinking": 197,
+   "finish_length": 428
+  },
+  "ko": {
+   "rows": 1216,
+   "prompt_tok": 171978,
+   "out_tok": 682591,
+   "thinking": 171,
+   "finish_length": 673
+  },
+  "mr": {
+   "rows": 200,
+   "prompt_tok": 12994,
+   "out_tok": 81372,
+   "thinking": 27,
+   "finish_length": 58
+  },
+  "ms": {
+   "rows": 200,
+   "prompt_tok": 14999,
+   "out_tok": 100703,
+   "thinking": 24,
+   "finish_length": 80
+  },
+  "nb": {
+   "rows": 200,
+   "prompt_tok": 11664,
+   "out_tok": 77180,
+   "thinking": 29,
+   "finish_length": 52
+  },
+  "nl": {
+   "rows": 200,
+   "prompt_tok": 24225,
+   "out_tok": 108429,
+   "thinking": 22,
+   "finish_length": 89
+  },
+  "pl": {
+   "rows": 1505,
+   "prompt_tok": 208207,
+   "out_tok": 912570,
+   "thinking": 229,
+   "finish_length": 925
+  },
+  "pt": {
+   "rows": 1216,
+   "prompt_tok": 409377,
+   "out_tok": 452447,
+   "thinking": 174,
+   "finish_length": 397
+  },
+  "ro": {
+   "rows": 200,
+   "prompt_tok": 13349,
+   "out_tok": 108838,
+   "thinking": 34,
+   "finish_length": 90
+  },
+  "ru": {
+   "rows": 1216,
+   "prompt_tok": 212511,
+   "out_tok": 652704,
+   "thinking": 170,
+   "finish_length": 629
+  },
+  "sk": {
+   "rows": 199,
+   "prompt_tok": 26596,
+   "out_tok": 99004,
+   "thinking": 30,
+   "finish_length": 88
+  },
+  "sv": {
+   "rows": 200,
+   "prompt_tok": 66869,
+   "out_tok": 107007,
+   "thinking": 40,
+   "finish_length": 82
+  },
+  "sw": {
+   "rows": 1150,
+   "prompt_tok": 52002,
+   "out_tok": 547645,
+   "thinking": 171,
+   "finish_length": 425
+  },
+  "ta": {
+   "rows": 200,
+   "prompt_tok": 18530,
+   "out_tok": 82401,
+   "thinking": 22,
+   "finish_length": 59
+  },
+  "te": {
+   "rows": 200,
+   "prompt_tok": 29878,
+   "out_tok": 120523,
+   "thinking": 37,
+   "finish_length": 112
+  },
+  "th": {
+   "rows": 1415,
+   "prompt_tok": 113600,
+   "out_tok": 553314,
+   "thinking": 193,
+   "finish_length": 342
+  },
+  "tl": {
+   "rows": 200,
+   "prompt_tok": 23551,
+   "out_tok": 74245,
+   "thinking": 33,
+   "finish_length": 40
+  },
+  "tr": {
+   "rows": 1505,
+   "prompt_tok": 263308,
+   "out_tok": 863921,
+   "thinking": 242,
+   "finish_length": 879
+  },
+  "uk": {
+   "rows": 1505,
+   "prompt_tok": 260875,
+   "out_tok": 842299,
+   "thinking": 216,
+   "finish_length": 828
+  },
+  "ur": {
+   "rows": 197,
+   "prompt_tok": 20320,
+   "out_tok": 76797,
+   "thinking": 29,
+   "finish_length": 51
+  },
+  "vi": {
+   "rows": 1216,
+   "prompt_tok": 361108,
+   "out_tok": 548708,
+   "thinking": 191,
+   "finish_length": 375
+  },
+  "zh": {
+   "rows": 1216,
+   "prompt_tok": 143968,
+   "out_tok": 726235,
+   "thinking": 185,
+   "finish_length": 764
+  }
+ },
+ "runs": [
+  {
+   "llm_kwargs": {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+    "max_model_len": 4096,
+    "gpu_memory_utilization": 0.92,
+    "max_num_seqs": 192,
+    "max_num_batched_tokens": 16384,
+    "limit_mm_per_prompt": {
+     "image": 0,
+     "video": 0,
+     "audio": 0
+    },
+    "seed": 0
+   },
+   "load_s": 479.9,
+   "gen_tokens": 262445,
+   "gen_seconds": 78.2,
+   "tok_per_s": 3356.3
+  },
+  {
+   "llm_kwargs": {
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+    "max_model_len": 4096,
+    "gpu_memory_utilization": 0.92,
+    "max_num_seqs": 192,
+    "max_num_batched_tokens": 16384,
+    "limit_mm_per_prompt": {
+     "image": 0,
+     "video": 0,
+     "audio": 0
+    },
+    "seed": 0
+   },
+   "load_s": 76.7,
+   "gen_tokens": 20542037,
+   "gen_seconds": 5079.4,
+   "tok_per_s": 4044.2
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "source_checkpoint": "/content/ftwork/ckpt/1",
+ "zlab_config_from": "~/.cache/huggingface/hub/models--z-lab--Qwen3.8-27B-DFlash2/snapshots/50307d4c4cde6860d4eee73e2547cd786fe8e8a4",
+ "n_tensors": 81,
+ "model_sha256": "3f39425d2a87a59c969b343d9d7ba01b11217fc5c2f4f753ee90d17239489192",
+ "config_sha256": "873e3556509b0da06e29654ba00d4944888d4b5e8a33afde25f7eb27d321e980"
+}

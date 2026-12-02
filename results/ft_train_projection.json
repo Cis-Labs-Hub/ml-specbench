@@ -1,0 +1,1 @@
+{"step_s_median": 0.783, "step_s_mean": 0.782, "steps_per_epoch": 7398, "epochs": 2.0, "total_steps": 14796, "projected_hours": 3.22, "max_hours": 5.0, "max_steps": 0, "epochs_covered": 2.0, "peak_alloc_gib": 18.75, "n_steps_measured": 34}

@@ -1,0 +1,8 @@
+{
+ "config_identical": true,
+ "same_tensor_names": true,
+ "shape_dtype_mismatch": [],
+ "n_tensors": 81,
+ "value_mismatch": {},
+ "ok": true
+}

@@ -1,0 +1,7 @@
+method,name,drafter,revision,k,al_en,al_non_en,al_matched_en,al_matched_non_en,speedup_c8_en,speedup_c8_non_en,speedup_c1_en,speedup_c1_non_en,langs_faster_than_mtp_c8,langs_al_above_mtp
+mtp,MTP head (built into the target),Qwen/Qwen3.8-27B-FP8,c3a462cc3d38cf351f3b26cbd763469eeb74ef81,3,2.9748,2.6978,3.0229,2.5951,1.8544,1.7049,2.2947,2.0018,,
+dflash-zlab,z-lab DFlash2,z-lab/Qwen3.8-27B-DFlash2,50307d4c4cde6860d4eee73e2547cd786fe8e8a4,7,3.8805,2.6132,3.9615,2.3313,2.2072,1.4679,3.1906,2.0609,3,9
+dflash-incoai,incoai DFlash2,incoai/Qwen3.8-27B-DFlash2,015e795645c74b1a0eeef3b570031fb62e769bc5,7,3.8805,2.6132,3.9615,2.3313,2.207,1.4684,3.1923,2.0615,3,9
+dflash-redhat,RedHat DFlash2,RedHatAI/Qwen3.8-27B-speculator.dflash2,2981a6bd815c90f128ebe1e54eefccd484ded5d2,7,3.7745,2.2738,3.9011,2.0041,2.0765,1.2708,3.112,1.7745,1,2
+dspark-redhat,RedHat DSpark,RedHatAI/Qwen3.8-27B-speculator.dspark,87ca2fdc67f316f6c1f9ebc7ef7bbb0ad299a4ce,7,3.6342,2.1206,3.7571,1.8811,1.9532,1.172,2.7589,1.6394,1,1
+dflash-cis,"z-lab DFlash2, multilingual fine-tune (study)",,,7,3.9215,2.7754,3.9679,2.4724,2.1722,1.554,3.1578,2.1532,4,11

@@ -1,0 +1,75 @@
+{
+ "n": 500,
+ "seed": "mlspecbench-v1",
+ "per_lang": {
+  "en": 25,
+  "zh": 25,
+  "es": 25,
+  "fr": 25,
+  "de": 25,
+  "ja": 25,
+  "ar": 25,
+  "pt": 25,
+  "ru": 25,
+  "ko": 25,
+  "hi": 25,
+  "tr": 25,
+  "vi": 25,
+  "pl": 25,
+  "id": 25,
+  "uk": 25,
+  "da": 25,
+  "th": 25,
+  "bn": 25,
+  "sw": 25
+ },
+ "per_kind": {
+  "chat": 200,
+  "instruct": 100,
+  "reasoning": 100,
+  "translation": 100
+ },
+ "fallback_rows": {
+  "da": 15,
+  "th": 15,
+  "bn": 10,
+  "sw": 10
+ },
+ "per_source": {
+  "CohereLabs/m-ArenaHard": 160,
+  "CohereLabs/aya_evaluation_suite": 150,
+  "CohereLabs/Global-MMLU": 90,
+  "google/wmt24pp": 100
+ },
+ "licenses": {
+  "apache-2.0": 500
+ },
+ "max_prompt_chars": 1036,
+ "sources": {
+  "mah": {
+   "repo": "CohereLabs/m-ArenaHard",
+   "rev": "ab393a96cd0b134a1acfa96e080af31e5e73a393",
+   "license": "apache-2.0",
+   "note": "Google-Translate (v3) translations of lmarena arena-hard-auto v0.1 prompts"
+  },
+  "aya": {
+   "repo": "CohereLabs/aya_evaluation_suite",
+   "rev": "e69f652e99144bf9e5019caa6c940fa1e9a24ba3",
+   "license": "apache-2.0",
+   "note": "200 prompts hand-picked from databricks-dolly-15k (CC-BY-SA-3.0), machine-translated with NLLB; dolly_human_edited = post-edited by fluent speakers"
+  },
+  "gmmlu": {
+   "repo": "CohereLabs/Global-MMLU",
+   "rev": "0e619dbeb34206cd48705a1a0ea7fb21cae09993",
+   "license": "apache-2.0",
+   "note": "translations (MT + community post-edits) of MMLU (MIT)"
+  },
+  "wmt": {
+   "repo": "google/wmt24pp",
+   "rev": "fd7405c06494bc66a57b25f55d217a72f96e60dc",
+   "license": "apache-2.0",
+   "note": "WMT24++ English sources with human reference translations"
+  }
+ },
+ "sha256": "57b92c21f34ca703a40e356781a0d05d5c632b8ee09817946acd43d254ada259"
+}

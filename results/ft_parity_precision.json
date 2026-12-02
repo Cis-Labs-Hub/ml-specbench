@@ -1,0 +1,34 @@
+{
+ "zlab_bf16_sdpa@512": {
+  "min_cos": 0.8041,
+  "top1_vs_fp32": 0.643
+ },
+ "spec_bf16_eager@512": {
+  "min_cos": 0.7151,
+  "top1_vs_fp32": 0.714
+ },
+ "spec_bf16_sdpa@512": {
+  "min_cos": 0.9101,
+  "top1_vs_fp32": 0.893
+ },
+ "spec_fp32w_autocast_flex@512": {
+  "min_cos": 0.9439,
+  "top1_vs_fp32": 0.893
+ },
+ "zlab_bf16_sdpa@3000": {
+  "min_cos": 0.3321,
+  "top1_vs_fp32": 0.179
+ },
+ "spec_bf16_eager@3000": {
+  "min_cos": 0.9955,
+  "top1_vs_fp32": 0.857
+ },
+ "spec_bf16_sdpa@3000": {
+  "min_cos": 0.9981,
+  "top1_vs_fp32": 0.929
+ },
+ "spec_fp32w_autocast_flex@3000": {
+  "min_cos": 0.999,
+  "top1_vs_fp32": 0.929
+ }
+}

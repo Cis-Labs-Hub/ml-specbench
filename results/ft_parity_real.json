@@ -1,0 +1,19 @@
+{
+ "min_cos": 0.9999998807907104,
+ "top1_agree": 1.0,
+ "path_agree": 1.0,
+ "blocks_per_ctx": 8,
+ "ctx": [
+  512,
+  3000
+ ],
+ "dtype": "float32",
+ "ok": true,
+ "trainer_path": {
+  "mean_cos_vs_fp32": 0.9991308227181435,
+  "min_block_cos_vs_fp32": 0.9944284558296204,
+  "top1_vs_fp32": 0.9464285895228386,
+  "error": null,
+  "note": "informational: bf16 autocast + flex vs fp32, random context features"
+ }
+}

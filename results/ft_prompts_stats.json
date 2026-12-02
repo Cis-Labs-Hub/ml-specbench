@@ -1,0 +1,816 @@
+{
+ "n": 39987,
+ "seed": "mlspecbench-ft-v1",
+ "sha256": "0169f165fbf6292ffabb171fa3ebeeb186dcf573a0fbf768e2289ddcd6aa8b4a",
+ "args": {
+  "out": "../ftwork/data/ft_prompts.jsonl",
+  "stats": "../ftwork/data/ft_prompts_stats.json",
+  "bench": "../specbench/data/prompts.jsonl",
+  "total": 40000,
+  "en_frac": 0.3,
+  "extra_per_lang": 200,
+  "low_weight": 1.25,
+  "max_per_lang": 1800,
+  "no_redistribute": false,
+  "max_per_prefix": 2,
+  "limit": null,
+  "seed": "mlspecbench-ft-v1",
+  "workers": 16
+ },
+ "sources": {
+  "wildchat": {
+   "repo": "allenai/WildChat-4.8M",
+   "rev": "c827c6df8fcf008219ffaffa4d1dd77491099367",
+   "license": "odc-by",
+   "gated": false,
+   "n_shards": 86,
+   "note": "first user turn; non-toxic release; toxic/redacted conversations dropped"
+  },
+  "aya": {
+   "repo": "CohereLabs/aya_dataset",
+   "rev": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+   "license": "apache-2.0",
+   "gated": false,
+   "note": "human-written `inputs` (train split)"
+  },
+  "oasst2": {
+   "repo": "OpenAssistant/oasst2",
+   "rev": "179dd21fc55192153d94adb0e0ce8f69e222bf75",
+   "license": "apache-2.0",
+   "gated": false,
+   "note": "root prompter messages, not deleted, review passed, not synthetic"
+  }
+ },
+ "bench": {
+  "path": "../specbench/data/prompts.jsonl",
+  "n": 500,
+  "sha256": "57b92c21f34ca703a40e356781a0d05d5c632b8ee09817946acd43d254ada259",
+  "matches_committed_stats": true
+ },
+ "decontam": {
+  "word_n": 13,
+  "char_n": {
+   "zh": 10,
+   "ja": 13,
+   "ko": 13,
+   "th": 20
+  },
+  "top_hits": {
+   "n": 1,
+   "note": "n-gram text removed in the public copy"
+  }
+ },
+ "per_lang": {
+  "en": {
+   "base_target": 12000,
+   "target": 12000,
+   "achieved": 12000,
+   "passed_filters": 1413865,
+   "pool_after_dedupe": 462551,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 12000
+   }
+  },
+  "zh": {
+   "base_target": 1156,
+   "target": 1216,
+   "achieved": 1216,
+   "passed_filters": 189546,
+   "pool_after_dedupe": 81612,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 1216
+   }
+  },
+  "es": {
+   "base_target": 1156,
+   "target": 1216,
+   "achieved": 1216,
+   "passed_filters": 56437,
+   "pool_after_dedupe": 39887,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 1216
+   }
+  },
+  "fr": {
+   "base_target": 1156,
+   "target": 1216,
+   "achieved": 1216,
+   "passed_filters": 148250,
+   "pool_after_dedupe": 42858,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 1216
+   }
+  },
+  "de": {
+   "base_target": 1156,
+   "target": 1216,
+   "achieved": 1216,
+   "passed_filters": 15939,
+   "pool_after_dedupe": 11607,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 1216
+   }
+  },
+  "ja": {
+   "base_target": 1156,
+   "target": 1216,
+   "achieved": 1216,
+   "passed_filters": 11730,
+   "pool_after_dedupe": 8296,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 1216
+   }
+  },
+  "ar": {
+   "base_target": 1156,
+   "target": 1216,
+   "achieved": 1216,
+   "passed_filters": 73258,
+   "pool_after_dedupe": 54005,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 1216
+   }
+  },
+  "pt": {
+   "base_target": 1156,
+   "target": 1216,
+   "achieved": 1216,
+   "passed_filters": 59751,
+   "pool_after_dedupe": 31046,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 1216
+   }
+  },
+  "ru": {
+   "base_target": 1156,
+   "target": 1216,
+   "achieved": 1216,
+   "passed_filters": 324541,
+   "pool_after_dedupe": 137691,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 1216
+   }
+  },
+  "ko": {
+   "base_target": 1156,
+   "target": 1216,
+   "achieved": 1216,
+   "passed_filters": 13919,
+   "pool_after_dedupe": 8260,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 1216
+   }
+  },
+  "hi": {
+   "base_target": 1156,
+   "target": 1061,
+   "achieved": 1061,
+   "passed_filters": 1310,
+   "pool_after_dedupe": 1061,
+   "short_of_base": 95,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200,
+    "CohereLabs/aya_dataset": 861
+   }
+  },
+  "tr": {
+   "base_target": 1445,
+   "target": 1505,
+   "achieved": 1505,
+   "passed_filters": 15981,
+   "pool_after_dedupe": 11524,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 1505
+   }
+  },
+  "vi": {
+   "base_target": 1156,
+   "target": 1216,
+   "achieved": 1216,
+   "passed_filters": 104724,
+   "pool_after_dedupe": 16399,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 1216
+   }
+  },
+  "pl": {
+   "base_target": 1445,
+   "target": 1505,
+   "achieved": 1505,
+   "passed_filters": 7696,
+   "pool_after_dedupe": 6752,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 1505
+   }
+  },
+  "id": {
+   "base_target": 1156,
+   "target": 1216,
+   "achieved": 1216,
+   "passed_filters": 48782,
+   "pool_after_dedupe": 33683,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 1216
+   }
+  },
+  "uk": {
+   "base_target": 1445,
+   "target": 1505,
+   "achieved": 1505,
+   "passed_filters": 5027,
+   "pool_after_dedupe": 3481,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 1505
+   }
+  },
+  "da": {
+   "base_target": 1445,
+   "target": 971,
+   "achieved": 971,
+   "passed_filters": 1025,
+   "pool_after_dedupe": 971,
+   "short_of_base": 474,
+   "by_source": {
+    "allenai/WildChat-4.8M": 866,
+    "CohereLabs/aya_dataset": 95,
+    "OpenAssistant/oasst2": 10
+   }
+  },
+  "th": {
+   "base_target": 1445,
+   "target": 1415,
+   "achieved": 1415,
+   "passed_filters": 1765,
+   "pool_after_dedupe": 1415,
+   "short_of_base": 30,
+   "by_source": {
+    "allenai/WildChat-4.8M": 609,
+    "CohereLabs/aya_dataset": 642,
+    "OpenAssistant/oasst2": 164
+   }
+  },
+  "bn": {
+   "base_target": 1445,
+   "target": 1499,
+   "achieved": 1499,
+   "passed_filters": 1808,
+   "pool_after_dedupe": 1654,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 223,
+    "CohereLabs/aya_dataset": 1276
+   }
+  },
+  "sw": {
+   "base_target": 1445,
+   "target": 1150,
+   "achieved": 1150,
+   "passed_filters": 1330,
+   "pool_after_dedupe": 1150,
+   "short_of_base": 295,
+   "by_source": {
+    "allenai/WildChat-4.8M": 842,
+    "CohereLabs/aya_dataset": 308
+   }
+  },
+  "it": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 12538,
+   "pool_after_dedupe": 9921,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  },
+  "nl": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 4899,
+   "pool_after_dedupe": 2971,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  },
+  "sv": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 3650,
+   "pool_after_dedupe": 1551,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  },
+  "nb": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 1395,
+   "pool_after_dedupe": 866,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  },
+  "fi": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 1588,
+   "pool_after_dedupe": 1118,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  },
+  "cs": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 850,
+   "pool_after_dedupe": 741,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  },
+  "el": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 1313,
+   "pool_after_dedupe": 1023,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  },
+  "he": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 1120,
+   "pool_after_dedupe": 805,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  },
+  "hu": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 2147,
+   "pool_after_dedupe": 2077,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  },
+  "ro": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 3017,
+   "pool_after_dedupe": 2693,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  },
+  "fa": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 19573,
+   "pool_after_dedupe": 15238,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  },
+  "ur": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 1085,
+   "pool_after_dedupe": 686,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  },
+  "ta": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 14163,
+   "pool_after_dedupe": 393,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 16,
+    "CohereLabs/aya_dataset": 184
+   }
+  },
+  "te": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 8335,
+   "pool_after_dedupe": 398,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 3,
+    "CohereLabs/aya_dataset": 197
+   }
+  },
+  "mr": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 3565,
+   "pool_after_dedupe": 413,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 32,
+    "CohereLabs/aya_dataset": 168
+   }
+  },
+  "ms": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 13881,
+   "pool_after_dedupe": 3783,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  },
+  "tl": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 8069,
+   "pool_after_dedupe": 6013,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  },
+  "ca": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 1913,
+   "pool_after_dedupe": 1631,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  },
+  "bg": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 1694,
+   "pool_after_dedupe": 1006,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  },
+  "sk": {
+   "base_target": 200,
+   "target": 200,
+   "achieved": 200,
+   "passed_filters": 458,
+   "pool_after_dedupe": 356,
+   "short_of_base": 0,
+   "by_source": {
+    "allenai/WildChat-4.8M": 200
+   }
+  }
+ },
+ "short_languages": {
+  "hi": "1061/1156",
+  "da": "971/1445",
+  "th": "1415/1445",
+  "sw": "1150/1445"
+ },
+ "per_source": {
+  "wildchat": {
+   "rows_read": 3199860,
+   "selected": 36082,
+   "drops": {
+    "decontam_char20": 1,
+    "dup_exact": 556180,
+    "dup_prefix": 676861,
+    "lang_not_targeted": 192338,
+    "redacted": 25609,
+    "too_long": 384707,
+    "too_short": 32220,
+    "wrong_language": 54753,
+    "wrong_script": 20647
+   },
+   "passed_filters_by_lang": {
+    "es": 48382,
+    "en": 1404595,
+    "ca": 1660,
+    "ru": 322891,
+    "fr": 146492,
+    "zh": 184005,
+    "tr": 11966,
+    "it": 11660,
+    "pt": 50517,
+    "de": 15130,
+    "nl": 3166,
+    "vi": 96186,
+    "bg": 1694,
+    "el": 690,
+    "id": 48049,
+    "sw": 983,
+    "ko": 13556,
+    "nb": 1395,
+    "pl": 6165,
+    "fa": 17996,
+    "ms": 3908,
+    "hu": 2030,
+    "tl": 6833,
+    "ja": 5387,
+    "sv": 2341,
+    "ar": 68282,
+    "uk": 4416,
+    "ro": 3017,
+    "da": 917,
+    "sk": 458,
+    "he": 1118,
+    "cs": 849,
+    "fi": 860,
+    "ur": 468,
+    "mr": 32,
+    "th": 874,
+    "bn": 279,
+    "hi": 282,
+    "ta": 53,
+    "te": 3
+   },
+   "raw_lang_labels": {
+    "English": 1652980,
+    "Russian": 352127,
+    "Chinese": 251264,
+    "French": 171259,
+    "Vietnamese": 127208,
+    "Yoruba": 92994,
+    "Arabic": 76537,
+    "Indonesian": 66532,
+    "Spanish": 56319,
+    "Portuguese": 56138,
+    "German": 25795,
+    "Persian": 23022,
+    "Maori": 21204,
+    "Tagalog": 20739,
+    "Turkish": 15683,
+    "Korean": 15674,
+    "Nolang": 14814,
+    "Sotho": 14724,
+    "Italian": 13327,
+    "Latin": 11081,
+    "Japanese": 7628,
+    "Polish": 7512,
+    "Serbian": 6477,
+    "Ukrainian": 5167,
+    "Malay": 4993,
+    "Esperanto": 4741,
+    "Dutch": 4571,
+    "Somali": 3740,
+    "Romanian": 3472,
+    "Hungarian": 3054,
+    "Swedish": 2856,
+    "Tswana": 2557,
+    "Estonian": 2390,
+    "Welsh": 2267,
+    "Finnish": 2086,
+    "Bulgarian": 1935,
+    "Catalan": 1908,
+    "Bokmal": 1657,
+    "Nynorsk": 1585,
+    "Swahili": 1482,
+    "Hebrew": 1373,
+    "Danish": 1302,
+    "Hindi": 1277,
+    "Tsonga": 1170,
+    "Czech": 1088,
+    "Azerbaijani": 1068,
+    "Xhosa": 1004,
+    "Thai": 975,
+    "Shona": 969,
+    "Albanian": 851,
+    "Afrikaans": 798,
+    "Slovene": 778,
+    "Greek": 764,
+    "Macedonian": 746,
+    "Lithuanian": 736,
+    "Urdu": 721,
+    "Basque": 666,
+    "Irish": 663,
+    "Slovak": 615,
+    "Mongolian": 584,
+    "Bengali": 582,
+    "Zulu": 562,
+    "Ganda": 554,
+    "Belarusian": 493,
+    "Bosnian": 455,
+    "Kazakh": 437,
+    "Croatian": 425,
+    "Latvian": 409,
+    "Tamil": 253,
+    "Georgian": 184,
+    "Icelandic": 176,
+    "Marathi": 34,
+    "Armenian": 21,
+    "Gujarati": 12,
+    "Telugu": 4,
+    "Punjabi": 3
+   }
+  },
+  "aya": {
+   "rows_read": 202362,
+   "selected": 3731,
+   "drops": {
+    "dup_exact": 4331,
+    "dup_prefix": 690,
+    "lang_unmapped": 102663,
+    "too_long": 80,
+    "too_short": 80,
+    "wrong_language": 455,
+    "wrong_script": 333
+   },
+   "passed_filters_by_lang": {
+    "fr": 1400,
+    "ar": 4965,
+    "ta": 14110,
+    "te": 8332,
+    "it": 732,
+    "es": 3835,
+    "pt": 8950,
+    "vi": 8498,
+    "ur": 617,
+    "mr": 3533,
+    "el": 623,
+    "nl": 1727,
+    "ms": 9973,
+    "tr": 4006,
+    "zh": 4890,
+    "id": 730,
+    "ja": 6258,
+    "uk": 522,
+    "en": 3896,
+    "de": 236,
+    "pl": 1477,
+    "sw": 347,
+    "fa": 1577,
+    "th": 724,
+    "bn": 1529,
+    "tl": 1236,
+    "da": 97,
+    "ru": 422,
+    "hi": 1028,
+    "sv": 1309,
+    "fi": 716,
+    "ko": 358,
+    "hu": 98
+   },
+   "raw_lang_labels": {
+    "tam": 14133,
+    "zsm": 10073,
+    "por": 8997,
+    "vie": 8676,
+    "tel": 8439,
+    "jpn": 6259,
+    "arb": 4995,
+    "zho": 4909,
+    "tur": 4046,
+    "eng": 3944,
+    "spa": 3854,
+    "mar": 3545,
+    "nld": 1733,
+    "pes": 1578,
+    "ben": 1534,
+    "pol": 1483,
+    "fra": 1422,
+    "swe": 1310,
+    "fil": 1241,
+    "hin": 1153,
+    "ind": 786,
+    "fin": 742,
+    "ita": 738,
+    "tha": 724,
+    "urd": 654,
+    "ell": 623,
+    "ukr": 522,
+    "rus": 423,
+    "swh": 366,
+    "kor": 361,
+    "deu": 241,
+    "hun": 98,
+    "dan": 97
+   }
+  },
+  "oasst2": {
+   "rows_read": 135174,
+   "selected": 174,
+   "drops": {
+    "deleted": 2,
+    "dup_exact": 202,
+    "dup_prefix": 5,
+    "lang_not_targeted": 90,
+    "not_root": 121320,
+    "too_long": 2,
+    "too_short": 93,
+    "wrong_language": 24,
+    "wrong_script": 42
+   },
+   "passed_filters_by_lang": {
+    "es": 4220,
+    "zh": 651,
+    "ru": 1228,
+    "en": 5374,
+    "uk": 89,
+    "de": 573,
+    "fr": 358,
+    "pt": 284,
+    "th": 167,
+    "it": 146,
+    "vi": 40,
+    "ca": 253,
+    "ja": 85,
+    "hu": 19,
+    "ar": 11,
+    "da": 11,
+    "fi": 12,
+    "pl": 54,
+    "ko": 5,
+    "tr": 9,
+    "nl": 6,
+    "id": 3,
+    "he": 2,
+    "cs": 1
+   },
+   "raw_lang_labels": {
+    "en": 5401,
+    "es": 4250,
+    "ru": 1246,
+    "zh": 716,
+    "de": 579,
+    "fr": 360,
+    "pt-BR": 286,
+    "ca": 255,
+    "th": 167,
+    "it": 147,
+    "uk-UA": 91,
+    "ja": 85,
+    "eu": 67,
+    "pl": 55,
+    "vi": 40,
+    "eo": 23,
+    "hu": 19,
+    "ar": 16,
+    "fi": 12,
+    "da": 11,
+    "tr": 9,
+    "nl": 6,
+    "ko": 5,
+    "id": 3,
+    "he": 2,
+    "cs": 1
+   }
+  }
+ },
+ "licenses": {
+  "odc-by": 36082,
+  "apache-2.0": 3905
+ },
+ "max_prompt_chars": 5998,
+ "build_seconds": 250.2
+}

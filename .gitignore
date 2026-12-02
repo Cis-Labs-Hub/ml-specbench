@@ -1,0 +1,22 @@
+# rebuilt by prompts.py; published as the Cis-Labs/ML-SpecBench dataset on Hugging Face
+data/prompts.jsonl
+# staging for the Hugging Face dataset repo (not part of the code repository)
+hf_dataset/
+# benchmark and fine-tuning outputs, work dirs, environments
+runs/
+runs_smoke/
+ftwork/
+*.tgz
+*.log
+.venv/
+.venv-spec/
+# weights and checkpoints never go in git
+*.safetensors
+*.bin
+*.pt
+ckpt*/
+export*/
+# python
+__pycache__/
+*.pyc
+.pytest_cache/

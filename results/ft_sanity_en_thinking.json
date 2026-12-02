@@ -1,0 +1,16 @@
+{
+ "/content/ftwork/runs_think_en/qwen3.8-27b/dflash-zlab": {
+  "al": 3.720051524259339,
+  "n": 25,
+  "by_lang": {
+   "en": 3.720051524259339
+  }
+ },
+ "/content/ftwork/runs_think_en/qwen3.8-27b/dflash-cis": {
+  "al": 3.7454000855798033,
+  "n": 25,
+  "by_lang": {
+   "en": 3.7454000855798033
+  }
+ }
+}
